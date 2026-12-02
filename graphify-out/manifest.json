@@ -1,0 +1,170 @@
+{
+  ".claude/settings.json": {
+    "mtime": 1796226245.3382266,
+    "seen": 1796226257.8570278,
+    "ast_hash": "7af61675452fcce78e9830b3e4133ffa",
+    "semantic_hash": ""
+  },
+  "package.json": {
+    "mtime": 1796224425.0585926,
+    "seen": 1796226257.8570344,
+    "ast_hash": "f69c95386bdef9d2f0f3ebbb47e01c31",
+    "semantic_hash": ""
+  },
+  "scripts/passwort.js": {
+    "mtime": 1796226034.6635714,
+    "seen": 1796226257.8570378,
+    "ast_hash": "516106a96c5675208a0848aded0984a0",
+    "semantic_hash": ""
+  },
+  "src/db.js": {
+    "mtime": 1796226275.1512802,
+    "seen": 1796226373.700312,
+    "ast_hash": "37c2907f838af7656f821929468d3629",
+    "semantic_hash": ""
+  },
+  "src/features/community.js": {
+    "mtime": 1796226034.6797798,
+    "seen": 1796226257.8570414,
+    "ast_hash": "ebccce3140991ec1707ee6ae5d374a65",
+    "semantic_hash": ""
+  },
+  "src/features/honeypot.js": {
+    "mtime": 1796226804.5270643,
+    "seen": 1796227030.976053,
+    "ast_hash": "0eae6f77c73aec5382d99d60c1067a77",
+    "semantic_hash": ""
+  },
+  "src/features/index.js": {
+    "mtime": 1796224747.6073713,
+    "seen": 1796226257.8570445,
+    "ast_hash": "6b9cba4a0d57b3cc860df55e16b791e5",
+    "semantic_hash": ""
+  },
+  "src/features/live.js": {
+    "mtime": 1796226034.6844969,
+    "seen": 1796226257.8570457,
+    "ast_hash": "d5522cc68423a69907450da5fc651b4b",
+    "semantic_hash": ""
+  },
+  "src/features/moderation.js": {
+    "mtime": 1796226273.766249,
+    "seen": 1796226373.7003224,
+    "ast_hash": "da815be290e3f3a88ca6ad546ae6c92e",
+    "semantic_hash": ""
+  },
+  "src/features/quiz.js": {
+    "mtime": 1796226034.6877544,
+    "seen": 1796226257.8570611,
+    "ast_hash": "9d13e65ee39d68261b6d83be5865d55b",
+    "semantic_hash": ""
+  },
+  "src/features/ranks.js": {
+    "mtime": 1796226273.8678071,
+    "seen": 1796226373.700348,
+    "ast_hash": "0de236d539865dcf7877cacc65493111",
+    "semantic_hash": ""
+  },
+  "src/features/setup.js": {
+    "mtime": 1796226804.1790042,
+    "seen": 1796227030.9760642,
+    "ast_hash": "2793c7eeb01541ba74d7f3bf3b4ba253",
+    "semantic_hash": ""
+  },
+  "src/features/sim.js": {
+    "mtime": 1796226274.1734772,
+    "seen": 1796226373.700351,
+    "ast_hash": "0cb823248284b86e8e66b90379b3c163",
+    "semantic_hash": ""
+  },
+  "src/features/spotting.js": {
+    "mtime": 1796226803.3641903,
+    "seen": 1796227030.9760675,
+    "ast_hash": "52ceef566fd7285af5e92dce63ef2280",
+    "semantic_hash": ""
+  },
+  "src/features/weather.js": {
+    "mtime": 1796226274.2967145,
+    "seen": 1796226373.7003536,
+    "ast_hash": "563cc7c084d34c52329078fb200099e7",
+    "semantic_hash": ""
+  },
+  "src/index.js": {
+    "mtime": 1796226803.5810544,
+    "seen": 1796227030.976071,
+    "ast_hash": "adbcb86a1250b6c08fc8de671ac466d4",
+    "semantic_hash": ""
+  },
+  "src/lib/airports.js": {
+    "mtime": 1796226034.6624866,
+    "seen": 1796226257.8570697,
+    "ast_hash": "5cf44531d5065d459e56d6c0f44db86a",
+    "semantic_hash": ""
+  },
+  "src/lib/http.js": {
+    "mtime": 1796226034.6614563,
+    "seen": 1796226257.8570712,
+    "ast_hash": "6a7374742cfc2d5d986d6f500ef7e3c4",
+    "semantic_hash": ""
+  },
+  "src/lib/layout.js": {
+    "mtime": 1796226274.5076575,
+    "seen": 1796226373.7003596,
+    "ast_hash": "41074c5b262fe9a3f8e56a7afe6ef391",
+    "semantic_hash": ""
+  },
+  "src/lib/metar.js": {
+    "mtime": 1796226832.602959,
+    "seen": 1796227030.9760787,
+    "ast_hash": "34b1c2cfd0f5483dc386df43e0769e5b",
+    "semantic_hash": ""
+  },
+  "src/lib/password.js": {
+    "mtime": 1796224416.7843554,
+    "seen": 1796226257.8570752,
+    "ast_hash": "df36eac663a2e0e3744cb1ddf98f9a86",
+    "semantic_hash": ""
+  },
+  "src/lib/util.js": {
+    "mtime": 1796226274.944424,
+    "seen": 1796226373.7003663,
+    "ast_hash": "b2b91058c6d296777bb315eb3f493fad",
+    "semantic_hash": ""
+  },
+  "test/avibot.test.js": {
+    "mtime": 1796226833.388968,
+    "seen": 1796227030.9760838,
+    "ast_hash": "5c169ca1418ae8982a71fd544c0a3550",
+    "semantic_hash": ""
+  },
+  "CLAUDE.md": {
+    "mtime": 1796226234.514074,
+    "seen": 1796226257.8570795,
+    "ast_hash": "dfe5fa7939121e96d61b54077cc9ab84",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1796226804.7105165,
+    "seen": 1796227030.9760869,
+    "ast_hash": "9b85fbec5c3fe5e3a4d970833aa809f1",
+    "semantic_hash": ""
+  },
+  "docs/superpowers/specs/2026-12-02-photo-rating-design.md": {
+    "mtime": 1796225939.2568128,
+    "seen": 1796226257.857082,
+    "ast_hash": "93b8b457344cdb0fa3a48ac2feec3ba9",
+    "semantic_hash": ""
+  },
+  "src/lib/legacy.js": {
+    "mtime": 1796226274.650929,
+    "seen": 1796226373.7003615,
+    "ast_hash": "78fabe846271c743edc4028820d53883",
+    "semantic_hash": ""
+  },
+  "package-lock.json": {
+    "mtime": 1796224425.0697708,
+    "seen": 1796226257.8570828,
+    "ast_hash": "ef728b6b1f2dafc43f16e2b9ab3e0f16",
+    "semantic_hash": ""
+  }
+}

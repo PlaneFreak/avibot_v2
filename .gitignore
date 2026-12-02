@@ -1,0 +1,5 @@
+node_modules/
+.env
+data/
+graphify-out/.graphify_build_state.json
+graphify-out/cache/
